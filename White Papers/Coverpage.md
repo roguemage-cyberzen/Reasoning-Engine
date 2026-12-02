@@ -36,3 +36,6 @@ The **Reasoning Engine** project challenges traditional brute-force paradigms by
     By mapping isomorphic, functionally equivalent paths (such as chemical rotational variations or symmetric therapeutic drug schedules) into canonical equivalence classes, the search is collapsed by entire orders of magnitude.
 *   **Modular CDCL(T) Core:**
     A fast, backtrack-driven Boolean solver is coupled directly to custom physical theory handlers (such as 3D Euclidean distance constraints ($T_{\text{geom}}$) and accumulative physiological budgets) to guarantee exact, mathematically verified solutions without relying on exhaustive search loops.
+
+<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/6571620b-b2b9-4e68-a64f-6a78eaddd717" />
+
