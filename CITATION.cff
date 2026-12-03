@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software or reference its structural complexity reduction architecture in your research, please cite it using the metadata below."
+title: "The Reasoning Engine: A Framework for Structural Complexity Reduction"
+abstract: >-
+  A deterministic, reduction-first computational framework and CDCL(T) solver
+  architecture designed to bypass exponential search spaces in NP-complete and
+  combinatorial optimization problems through relational symmetry breaking,
+  canonical equivalence mapping, and topological invariant propagation.
+authors:
+  - family-names: "Hume"
+    given-names: "Mike"
+    alias: "roguemage-cyberzen"
+type: software
+version: "1.0.0"
+date-released: "2026-12-02"
+repository-code: "https://github.com/roguemage-cyberzen/Reasoning-Engine"
+license: "MIT"
+keywords:
+  - "computational-complexity"
+  - "np-complete"
+  - "sat-solver"
+  - "cdcl"
+  - "symmetry-breaking"
+  - "combinatorial-optimization"
+  - "structural-reduction"
+  - "rust"
+  - "python"
+preferred-citation:
+  type: report
+  title: "The Reasoning Engine: A Framework for Structural Complexity Reduction"
+  authors:
+    - family-names: "Hume"
+      given-names: "Mike"
+  year: 2026
+  institution:
+    name: "Independent Research"
